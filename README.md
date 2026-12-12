@@ -1,5 +1,5 @@
 # Ex.06 Complex Problem: Restaurant Website
-## Date:30/11/2026
+## Date:12/12/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -30,6 +30,7 @@ Publish the website in Localhost.
 ## PROGRAM:
 home.html
 ```
+
 <html>
 <head>
   <title>Home</title>
@@ -51,15 +52,17 @@ home.html
  
 
   <div class="photos">
-    <img src="c:\Users\acer\Downloads\WhatsApp Image 2026-11-26 at 10.12.50 PM.jpeg">
-    <img src="c:\Users\acer\Downloads\S&L Restaurant_ Warm Modern Dining.png">
+    <img src="photo.jpeg">
+    <img src="dining.png">
   </div>
 
   <footer>S LAKSHIKA - (26019050)</footer>
 </body>
+</html>
 ```
 menu.html
 ```
+
 
 <html>
 <head>
@@ -77,18 +80,18 @@ menu.html
   <h1>MENU</h1>
 
   <div class="cards">
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 221933.png"><h3>Biryani</h3><p>Rs. 220</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 222118.png"><h3>Chicken 65</h3><p>Rs. 180</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 222153.png"><h3>Parotta</h3><p>Rs. 60</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 222444.png"><h3>Butter Chicken</h3><p>Rs. 240</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 222415.png"><h3>Dosa</h3><p>Rs. 80</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 222228.png"><h3>Tandoori Chicken</h3><p>Rs. 260</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 222255.png"><h3>Gulab Jamun</h3><p>Rs. 70</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 222326.png"><h3>Payasam</h3><p>Rs. 90</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-27 094953.png"><h3>Chilli Parotta</h3><p>Rs. 280</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-27 095041.png"><h3>Chicken Rice</h3><p>Rs. 110</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-27 095238.png"><h3>Rasamalai</h3><p>Rs. 70</p></div>
-  <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-27 095214.png"><h3>Ice Cream</h3><p>Rs. 90</p></div>
+  <div class="card"><img src="briyani.png"><h3>Biryani</h3><p>Rs. 220</p></div>
+  <div class="card"><img src="chicken65.png"><h3>Chicken 65</h3><p>Rs. 180</p></div>
+  <div class="card"><img src="parotta.png"><h3>Parotta</h3><p>Rs. 60</p></div>
+  <div class="card"><img src="paneer.png"><h3>Butter Chicken</h3><p>Rs. 240</p></div>
+  <div class="card"><img src="dosa.png"><h3>Dosa</h3><p>Rs. 80</p></div>
+  <div class="card"><img src="grill.png"><h3>Tandoori Chicken</h3><p>Rs. 260</p></div>
+  <div class="card"><img src="jamun.png"><h3>Gulab Jamun</h3><p>Rs. 70</p></div>
+  <div class="card"><img src="payasam.png"><h3>Payasam</h3><p>Rs. 90</p></div>
+  <div class="card"><img src="thokku.png"><h3>Chilli Parotta</h3><p>Rs. 280</p></div>
+  <div class="card"><img src="fried.png"><h3>Chicken Rice</h3><p>Rs. 110</p></div>
+  <div class="card"><img src="rasamalai.png"><h3>Rasamalai</h3><p>Rs. 70</p></div>
+  <div class="card"><img src="ice.png"><h3>Ice Cream</h3><p>Rs. 90</p></div>
 </div>
 </div>
 
@@ -114,12 +117,12 @@ admin.html
   <h1>ADMINISTRATION TEAM</h1>
 
   <div class="cards">
-    <div class="card"><img src="c:\Users\acer\Downloads\WhatsApp Image 2026-11-24 at 1.16.51 PM (1).jpeg"><h3>S Lakshika</h3><p>CEO</p></div>
-    <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 223403.png"><h3>Ruthraj</h3><p>Marketing Manager</p></div>
-    <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 223252.png"><h3>Dhoni</h3><p>Operations Manager</p></div>
-    <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 223333.png"><h3>Jadeja</h3><p>HR Manager</p></div>
-    <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 223439.png"><h3>Dube</h3><p>Executive Chef</p></div>
-    <div class="card"><img src="c:\Users\acer\Pictures\Screenshots\Screenshot 2026-11-26 223508.png"><h3>Rohit</h3><p>Customer Service Manager</p></div>
+    <div class="card"><img src="rest.jpeg"><h3>S Lakshika</h3><p>CEO</p></div>
+    <div class="card"><img src="ruthraj.png"><h3>Ruthraj</h3><p>Marketing Manager</p></div>
+    <div class="card"><img src="dhoni.png"><h3>Dhoni</h3><p>Operations Manager</p></div>
+    <div class="card"><img src="jadeja.png"><h3>Jadeja</h3><p>HR Manager</p></div>
+    <div class="card"><img src="dube.png"><h3>Dube</h3><p>Executive Chef</p></div>
+    <div class="card"><img src="rohit.png"><h3>Rohit</h3><p>Customer Service Manager</p></div>
   </div>
 
   <footer> S LAKSHIKA - (26019050)</footer>
@@ -128,6 +131,7 @@ admin.html
 ```
 contact.html
 ```
+
 
 <html>
 <head>
@@ -166,22 +170,31 @@ contact.html
 home.css
 ```
 body {
-  margin: 0;
-  font-family: Georgia, serif;
-  background-color: pink;
-  background-image: url("background.jpg");
-  background-size: cover;
-  background-attachment: fixed;
-  color: white;
+    background-color: black;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
 }
 
 nav {
-  background-color: paleturquoise;
-  border: 2px solid black;
-  width: 550px;
-  padding: 15px;
-  margin: 20px 20px 0 auto;
-  text-align: center;
+    background-color: lavender;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    flex-direction:row;
+    flex-wrap: wrap;
+    text-align: center;
+    margin: 20px 20px 0 auto;
+    border: 2px solid;
+    width:100%;
+  
+
 }
 nav a {
   margin: 0 20px;
@@ -197,6 +210,13 @@ h1 {
 
 .content {
   padding: 20px;
+}
+.content h2 {
+    color: white;
+}
+
+.content p {
+    color: white;
 }
 
 .photos {
@@ -219,137 +239,280 @@ footer {
 menu.css
 ```
 body {
-  margin: 0;
-  font-family: Georgia, serif;
-  background-color: pink;
-  background-image: url("background.jpg");
-  background-size: cover;
-  background-attachment: fixed;
-  color: white;
+    background-color: black;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+}
+h1 {
+    background-color: plum;
+    color: purple;
+    padding: 20px;
+}
+
+h2 {
+    color: magenta;
 }
 
 nav {
-  background-color: paleturquoise;
-  border: 2px solid black;
-  width: 550px;
-  padding: 15px;
-  margin: 20px 20px 0 auto;
-  text-align: center;
+    background-color: lavender;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    flex-direction:row;
+    flex-wrap: wrap;
+    text-align: center;
+    margin: 20px 20px 0 auto;
+    border: 2px solid;
+    width:100%;
+  
+
 }
+
 nav a {
-  margin: 0 20px;
-  color: darkblue;
+    color: dusty palevioletred;
+    text-decoration: none;
+    margin:0 20px;
 }
 
-h1 {
-  font-size: 80px;
-  color: mediumvioletred;
-  margin: 20px;
+p {
+    font-size: 25px;
+    color: blue;
 }
 
-.cards {
-  display: flex;
-  gap: 15px;
-  padding: 20px;
+h3 {
+    color: white;
 }
-.card {
-  background-color: beige;
-  color: black;
-  text-align: center;
-  padding: 15px;
-  border-radius: 10px;
-  flex: 1;
+
+img {
+    width: 250px;
+    height: 180px;
 }
-.card img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
+
+form {
+    background-color: beige;
+    padding: 25px;
+    margin: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    padding: 10px 25px;
+    border: none;
 }
 
 footer {
-  background-color: gray;
-  text-align: center;
-  padding: 5px;
-  color: black;
+    background-color: gray;
+    color: black;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    text-align: center;
+    padding: 15px;
+}
+
+.menu-item img {
+    width: 250px;
+    height: 180px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    width: 250px;
+    text-align: center;
+    padding: 10px;
+}
+
+.card img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
 }
 ```
 admin.css
 ```
 body {
-  margin: 0;
-  font-family: Georgia, serif;
-  background-color: pink;
-  background-image: url("background.jpg");
-  background-size: cover;
-  background-attachment: fixed;
-  color: white;
+    background-color: black;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+}
+
+
+h1 {
+    background-color: aqua;
+    color: blue;
+    padding: 20px;
+}
+
+h2 {
+    color: magenta;
 }
 
 nav {
-  background-color: paleturquoise;
-  border: 2px solid black;
-  width: 550px;
-  padding: 15px;
-  margin: 20px 20px 0 auto;
-  text-align: center;
+    background-color: lavender;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    flex-direction:row;
+    flex-wrap: wrap;
+    text-align: center;
+    margin: 20px 20px 0 auto;
+    border: 2px solid;
+    width:100%;
+  
+
 }
+
 nav a {
-  margin: 0 20px;
-  color: darkblue;
+    color: dusty palevioletred;
+    text-decoration: none;
+    margin:0 20px;
 }
 
-h1 {
-  font-size: 80px;
-  color: magenta;
-  margin: 20px;
+p {
+    font-size: 25px;
+    color: blue;
 }
 
-.cards {
-  display: flex;
-  gap: 15px;
-  padding: 20px;
+h3 {
+    color: white;
 }
-.card {
-  background-color: beige;
-  color: black;
-  text-align: center;
-  padding: 15px;
-  border-radius: 10px;
-  flex: 1;
+
+img {
+    width: 250px;
+    height: 180px;
 }
-.card img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
+
+form {
+    background-color: beige;
+    padding: 25px;
+    margin: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    padding: 10px 25px;
+    border: none;
 }
 
 footer {
-  background-color: gray;
-  text-align: center;
-  padding: 5px;
-  color: black;
+    background-color: gray;
+    color: black;
+    padding: 10px;
+    margin-top: 30px;
 }
+
+.menu-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    text-align: center;
+    padding: 15px;
+}
+
+.menu-item img {
+    width: 250px;
+    height: 180px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    justify-items: center;
+    padding: 20px;
+}
+.card {
+    width: 250px;
+    text-align: center;
+    padding: 10px;
+}
+
+.card img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+
 ```
 contact.css
 ```
 body {
-  margin: 0;
-  font-family: Georgia, serif;
-  background-color: pink;
-  background-image: url("background.jpg");
-  background-size: cover;
-  background-attachment: fixed;
-  color: white;
+    background-color: black;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
 }
 
 nav {
-  background-color: paleturquoise;
-  border: 2px solid black;
-  width: 550px;
-  padding: 15px;
-  margin: 20px 20px 0 auto;
-  text-align: center;
+    background-color: lavender;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    flex-direction:row;
+    flex-wrap: wrap;
+    text-align: center;
+    margin: 20px 20px 0 auto;
+    border: 2px solid;
+    width:100%;
+  
+
 }
+
 nav a {
   margin: 0 20px;
   color: darkblue;
@@ -357,12 +520,19 @@ nav a {
 
 h1 {
   font-size: 80px;
-  color: skyblue;
+  color: gold;
   margin: 20px;
 }
 
 .content {
   padding: 20px;
+}
+.content h2 {
+    color: white;
+}
+
+.content p {
+    color: white;
 }
 
 footer {
